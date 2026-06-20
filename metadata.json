@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Simulation",
+  "description": "An immersive, uncensored social media simulation with flirty bot interactions, stories, feeds, reels, and integrated AI-powered direct messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
